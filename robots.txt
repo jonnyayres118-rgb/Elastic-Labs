@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elastic-labs.com/sitemap.xml
